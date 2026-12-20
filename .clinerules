@@ -1,7 +1,7 @@
 # Skills & Technical Rules for match-the-reel-mcp
 
 ## Python & FastAPI
-- Use strictly typed Python 3.14.
+- Use strictly typed Python 3.11.
 - Use FastAPI for the web framework.
 - Use Pydantic v2 for data validation and settings.
 - Follow PEP 8 guidelines, enforced by Ruff.

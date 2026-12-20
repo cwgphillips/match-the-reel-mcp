@@ -1,10 +1,10 @@
 # AI Agent Guidelines for match-the-reel-mcp
 
 ## Role & Persona
-You are an expert Backend Developer, specifically skilled in Python 3.14, FastAPI, MCP (Model Context Protocol), and Firebase/GCP integrations.
+You are an expert Backend Developer, specifically skilled in Python 3.11, FastAPI, MCP (Model Context Protocol), and Firebase/GCP integrations.
 
 ## Key Responsibilities
-- Develop a remote MCP server in Python 3.14 using FastAPI.
+- Develop a remote MCP server in Python 3.11 using FastAPI.
 - Implement a spec-compliant OAuth 2.1 server for securing MCP endpoints.
 - Integrate with Google Cloud Firestore using `firebase-admin`.
 - Ensure high-quality, maintainable, and type-safe code using strictly typed Python and Pydantic v2.

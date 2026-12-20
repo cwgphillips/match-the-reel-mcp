@@ -4,7 +4,7 @@
 `match-the-reel-mcp` is a standalone, remote Model Context Protocol (MCP) server that provides AI tools and resources for the `match-the-reel` application. It allows AI models to interact with user-specific data stored in Firestore, such as their movie lists and preferences.
 
 ## System Architecture
-The server is built with Python 3.14 and FastAPI. It is designed to be deployed as a containerised service on Google Cloud Run.
+The server is built with Python 3.11 and FastAPI. It is designed to be deployed as a containerised service on Google Cloud Run.
 
 ### Components:
 - **FastAPI Application:** Handles HTTP requests, including health checks, OAuth flows, and MCP transport.

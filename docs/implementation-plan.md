@@ -5,7 +5,7 @@
 ### Stage 1: Bootstrap Rules, Docs, Project Scaffolding & Base Server
 - [x] Inspect reference files in `match-the-reel`.
 - [x] Create adapted docs (`.clinerules`, `.clineignore`, `docs/`).
-- [ ] Initialise Python 3.14 project with `uv`.
+- [ ] Initialise Python 3.11 project with `uv`.
 - [ ] Build minimal FastAPI app with `/health`.
 - [ ] Add unit tests.
 
@@ -32,7 +32,7 @@
 - [ ] `docs/spa-integration.md` with Firestore rules and React component.
 
 ## Technical Stack
-- Python 3.14
+- Python 3.11
 - `uv` for dependency management
 - FastAPI + Uvicorn
 - `mcp` Python SDK
