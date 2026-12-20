@@ -24,9 +24,9 @@
 - [x] Integration tests for authenticated MCP access.
 
 ### Stage 4: Deployment Packaging & CI/CD
-- [ ] Production multi-stage Dockerfile.
-- [ ] Cloud Run deployment documentation.
-- [ ] GitHub Actions workflow.
+- [x] Production multi-stage Dockerfile.
+- [x] Cloud Run deployment documentation.
+- [x] GitHub Actions workflow.
 
 ### Stage 5: SPA Consent & Firestore Rules Handoff Guide
 - [ ] `docs/spa-integration.md` with Firestore rules and React component.
