@@ -29,7 +29,7 @@
 - [x] GitHub Actions workflow.
 
 ### Stage 5: SPA Consent & Firestore Rules Handoff Guide
-- [ ] `docs/spa-integration.md` with Firestore rules and React component.
+- [x] `docs/spa-integration.md` with Firestore rules and React component.
 
 ## Technical Stack
 - Python 3.11
