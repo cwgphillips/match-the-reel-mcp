@@ -9,6 +9,7 @@ from uvicorn.middleware.proxy_headers import ProxyHeadersMiddleware
 from match_the_reel_mcp.config import settings
 from match_the_reel_mcp.firebase import initialize_firebase
 from match_the_reel_mcp.auth.router import router as auth_router
+from match_the_reel_mcp.mcp.router import router as mcp_router
 
 # Configure logging
 logging.basicConfig(
@@ -41,6 +42,7 @@ app.add_middleware(ProxyHeadersMiddleware, trusted_hosts=["*"])
 
 # Include routers
 app.include_router(auth_router)
+app.include_router(mcp_router)
 
 
 @app.get("/health")

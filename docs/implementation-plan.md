@@ -5,23 +5,23 @@
 ### Stage 1: Bootstrap Rules, Docs, Project Scaffolding & Base Server
 - [x] Inspect reference files in `match-the-reel`.
 - [x] Create adapted docs (`.clinerules`, `.clineignore`, `docs/`).
-- [ ] Initialise Python 3.11 project with `uv`.
-- [ ] Build minimal FastAPI app with `/health`.
-- [ ] Add unit tests.
+- [x] Initialise Python 3.11 project with `uv`.
+- [x] Build minimal FastAPI app with `/health`.
+- [x] Add unit tests.
 
 ### Stage 2: OAuth 2.1 + PKCE + DCR Implementation
-- [ ] Implement OAuth 2.1 discovery metadata.
-- [ ] Implement Dynamic Client Registration.
-- [ ] Implement Authorisation & Consent Handoff logic.
-- [ ] Implement Token & Revocation endpoints.
-- [ ] Implement Bearer Auth Middleware.
-- [ ] Comprehensive OAuth tests.
+- [x] Implement OAuth 2.1 discovery metadata.
+- [x] Implement Dynamic Client Registration.
+- [x] Implement Authorisation & Consent Handoff logic.
+- [x] Implement Token & Revocation endpoints.
+- [x] Implement Bearer Auth Middleware.
+- [x] Comprehensive OAuth tests.
 
 ### Stage 3: Streamable HTTP MCP Endpoint & User-Scoped Tools
-- [ ] Mount MCP Streamable HTTP endpoint at `/mcp`.
-- [ ] Implement User-Scoped Firestore tool handlers.
-- [ ] Define Pydantic models for movie data.
-- [ ] Integration tests for authenticated MCP access.
+- [x] Mount MCP Streamable HTTP endpoint at `/mcp`.
+- [x] Implement User-Scoped Firestore tool handlers.
+- [x] Define Pydantic models for movie data.
+- [x] Integration tests for authenticated MCP access.
 
 ### Stage 4: Deployment Packaging & CI/CD
 - [ ] Production multi-stage Dockerfile.
