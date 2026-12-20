@@ -8,6 +8,7 @@ from uvicorn.middleware.proxy_headers import ProxyHeadersMiddleware
 
 from match_the_reel_mcp.config import settings
 from match_the_reel_mcp.firebase import initialize_firebase
+from match_the_reel_mcp.auth.router import router as auth_router
 
 # Configure logging
 logging.basicConfig(
@@ -37,6 +38,9 @@ app = FastAPI(
 
 # Enable proxy headers for deployment behind Cloud Run/Load Balancer
 app.add_middleware(ProxyHeadersMiddleware, trusted_hosts=["*"])
+
+# Include routers
+app.include_router(auth_router)
 
 
 @app.get("/health")
