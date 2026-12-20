@@ -1,0 +1,40 @@
+# Skills & Technical Rules for match-the-reel-mcp
+
+## Python & FastAPI
+- Use strictly typed Python 3.14.
+- Use FastAPI for the web framework.
+- Use Pydantic v2 for data validation and settings.
+- Follow PEP 8 guidelines, enforced by Ruff.
+- Use `uv` for dependency management and project execution.
+- Maintain a clean `src/` layout.
+
+## MCP (Model Context Protocol)
+- Use official `mcp` Python SDK v2.
+- Implement Streamable HTTP transport for the `/mcp` endpoint.
+- Ensure all tools are strictly typed and documented.
+- Scoped all Firestore queries to the authenticated user's `uid`.
+
+## Testing
+- Use `pytest` and `pytest-asyncio` for testing.
+- Maintain high test coverage for OAuth logic and MCP tools.
+- Use `httpx` for ASGI app testing.
+
+## Git Workflow
+- Always `git add` new, deleted, or modified files automatically.
+- **NEVER** use `git commit` without asking for and receiving explicit user approval.
+
+## Project Structure & Conventions
+- Maintain documentation (e.g., `docs/spec.md`, `docs/Agent.md`) as the project evolves.
+- Use British English spelling and grammar throughout the codebase, documentation, and UI.
+
+## Terminal & Command Output Hygiene
+- Always pass quiet/non-interactive flags to CLI tools.
+- Use `uv run` for executing commands within the environment.
+
+## Context & File Hygiene
+- Read only specific files required for the active stage.
+- Exclude `.venv/`, `__pycache__/`, and build artifacts from context.
+- Prefer targeted diff edits (`replace_in_file`) over full-file rewrites.
+
+## Task Handoff & Context Limits
+- Keep active task context lean; pause and provide a summary at the end of each stage.
